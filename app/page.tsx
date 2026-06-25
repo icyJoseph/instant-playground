@@ -5,15 +5,18 @@ export default function Home() {
 
       <section className="space-y-2">
         <h2 className="text-xl font-semibold text-red-400">
-          1. Blocking (/shop)
+          1. Blocking (/products)
         </h2>
         <p className="text-zinc-400">
-          Navigate between <code>/shop/shoes</code> and <code>/shop/hats</code>.
-          The initial load works because the root layout has a Suspense boundary
-          that catches the async data fetch. But on a client-side navigation the
-          shared <code>/shop</code> layout is the entry point, which is below
-          the root Suspense. The page fetches uncached data with no local
-          Suspense, so the navigation blocks until the data resolves.
+          Navigate between <code>/products/tee</code>,{" "}
+          <code>/products/joggers</code>, and{" "}
+          <code>/products/tennis-shoes</code>. The page fetches a featured list
+          and a single product from{" "}
+          <code>https://next-recipe-api.vercel.dev</code>. The featured fetch is
+          uncached and <code>params</code> is awaited at the top level, so both
+          block the prefetch and the in-flight navigation. Fixing this is a
+          two-step progression: cache the uncached fetch, then move the param
+          await into a Suspense boundary.
         </p>
       </section>
 

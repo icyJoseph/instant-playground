@@ -26,16 +26,22 @@ export default function RootLayout({
             <span className="text-zinc-600">|</span>
             <span className="text-zinc-500 font-medium">Blocking:</span>
             <Link
-              href="/shop/shoes"
+              href="/products/tee"
               className="text-red-400 hover:text-red-300"
             >
-              Shop Shoes
+              Tee
             </Link>
             <Link
-              href="/shop/hats"
+              href="/products/joggers"
               className="text-red-400 hover:text-red-300"
             >
-              Shop Hats
+              Joggers
+            </Link>
+            <Link
+              href="/products/tennis-shoes"
+              className="text-red-400 hover:text-red-300"
+            >
+              Tennis Shoes
             </Link>
 
             <span className="text-zinc-600">|</span>

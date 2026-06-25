@@ -1,15 +1,11 @@
 import { fetchProduct, fetchInventory } from "../../lib/data";
 
-// export const unstable_instant = { prefetch: "static" };
-
 export default async function ShopProductPage({
   params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
-  const { id } = await params;
-  const product = await fetchProduct(id);
-  const inventory = await fetchInventory(id);
+}: PageProps<"/shop/[slug]">) {
+  const { slug } = await params;
+  const product = await fetchProduct(slug);
+  const inventory = await fetchInventory(slug);
 
   return (
     <div className="rounded-lg border border-zinc-800 p-6 space-y-3">

@@ -4,14 +4,12 @@ import { connection } from "next/server";
 
 export default async function StoreProductPage({
   params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
+}: PageProps<"/store/[slug]">) {
   return (
     <div className="rounded-lg border border-zinc-800 p-6 space-y-3">
       <Suspense>
-        {params.then(({ id }) => {
-          return <ProductInfo id={id} />;
+        {params.then(({ slug }) => {
+          return <ProductInfo slug={slug} />;
         })}
       </Suspense>
       <Suspense
@@ -36,9 +34,9 @@ export default async function StoreProductPage({
   );
 }
 
-async function ProductInfo({ id }: { id: string }) {
+async function ProductInfo({ slug }: { slug: string }) {
   "use cache";
-  const product = await fetchProduct(id);
+  const product = await fetchProduct(slug);
   return (
     <>
       <h3 className="text-lg font-semibold">{product.name}</h3>
@@ -47,8 +45,10 @@ async function ProductInfo({ id }: { id: string }) {
   );
 }
 
-async function Inventory({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
-  const inventory = await fetchInventory(id);
+async function Inventory({
+  params,
+}: Omit<PageProps<"/store/[slug]">, "searchParams">) {
+  const { slug } = await params;
+  const inventory = await fetchInventory(slug);
   return <p className="text-zinc-400">{inventory.count} in stock</p>;
 }
