@@ -9,8 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@next/playwright": "16.2.0-canary.71",
-    "next": "https://vercel-packages.vercel.app/next/prs/91005/next",
+    "@next/playwright": "16.3.0-canary.63",
+    "next": "16.3.0-canary.67",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },

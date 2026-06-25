@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@next/playwright':
-        specifier: 16.2.0-canary.71
-        version: 16.2.0-canary.71
+        specifier: 16.3.0-canary.63
+        version: 16.3.0-canary.63(@playwright/test@1.58.2)
       next:
-        specifier: https://vercel-packages.vercel.app/next/prs/91005/next
-        version: https://vercel-packages.vercel.app/next/prs/91005/next(@babel/core@7.29.0)(@playwright/test@1.58.2)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        specifier: 16.3.0-canary.67
+        version: 16.3.0-canary.67(@babel/core@7.29.0)(@playwright/test@1.58.2)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react:
         specifier: 19.2.3
         version: 19.2.3
@@ -357,22 +357,71 @@ packages:
   '@napi-rs/wasm-runtime@0.2.12':
     resolution: {integrity: sha512-ZVWUcfwY4E/yPitQJl481FjFo3K22D6qF0DuFH6Y/nbnE11GY5uguDxZMGXPQ8WQ0128MXQD7TnfHyK4oWoIJQ==}
 
-  '@next/env@https://vercel-packages.vercel.app/next/commits/e6e7512fab4b9f9c7b5e46009cf4859cd9317397/@next/env':
-    resolution: {integrity: sha512-Tw6XEHEYymYLzjqJHtv85zTfvl9R36CupiMQmD6gPto3+6e3nWpI2wIJjJo+vWfE2ct4RDy1H7pCgCb/ax0qDg==, tarball: https://vercel-packages.vercel.app/next/commits/e6e7512fab4b9f9c7b5e46009cf4859cd9317397/@next/env}
-    version: 16.2.0-preview-e6e7512f-20260307
+  '@next/env@16.3.0-canary.67':
+    resolution: {integrity: sha512-AFhGDNr/Q7rhhRxTO4rMbZHpOsqFpJ9FeSLWTkIi56NxhD/kgiI5uUwUwqQV3keAmfEdrZadV8PI6zNDA/ufqA==}
 
   '@next/eslint-plugin-next@16.1.6':
     resolution: {integrity: sha512-/Qq3PTagA6+nYVfryAtQ7/9FEr/6YVyvOtl6rZnGsbReGLf0jZU6gkpr1FuChAQpvV46a78p4cmHOVP8mbfSMQ==}
 
-  '@next/playwright@16.2.0-canary.71':
-    resolution: {integrity: sha512-ikMJln1RzbnXc+yhDEhWIvoNbL5TDKdXEthMKhb4HNnNWRd9pFHRszSl9WjbkwQvGep9XE1IQ14ev3bbhW/2+w==}
+  '@next/playwright@16.3.0-canary.63':
+    resolution: {integrity: sha512-5h7r2HFxhRjiDCgwbAjDlo9blKebkf/8/XJw6pWAdShfhHOuJ69ceR26OxKg7YwNQ6SnPljkK+qlgdKhyHtoIw==}
+    peerDependencies:
+      '@playwright/test': '>=1.0.0'
+    peerDependenciesMeta:
+      '@playwright/test':
+        optional: true
 
-  '@next/swc-linux-x64-gnu@https://vercel-packages.vercel.app/next/commits/e6e7512fab4b9f9c7b5e46009cf4859cd9317397/@next/swc-linux-x64-gnu':
-    resolution: {integrity: sha512-UrXaLkwR1MzMyB04z8cUid9hkLBMrad12sAoLi2Z9U133GuObHjJGqJq9gOX4rFHe/czR/WOCJKBI3/JHwBDeg==, tarball: https://vercel-packages.vercel.app/next/commits/e6e7512fab4b9f9c7b5e46009cf4859cd9317397/@next/swc-linux-x64-gnu}
-    version: 16.2.0-preview-e6e7512f-20260307
+  '@next/swc-darwin-arm64@16.3.0-canary.67':
+    resolution: {integrity: sha512-tl5pS2Vp1/kh9Oohq10WeRMCJ+1I75Xh5Gd8Ff65BnpJLS7e5Hph6c9D7EJ2CN5Nj06pTadEBJRrlejv81FMKA==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@next/swc-darwin-x64@16.3.0-canary.67':
+    resolution: {integrity: sha512-evmlecU0iz7gfnn/v9xby9xZdVoxE9yoFXOCiTSepRzXwxQgA9YyPBVrwTxk67ibGLpkN62coSv8+u8rkERFnw==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@next/swc-linux-arm64-gnu@16.3.0-canary.67':
+    resolution: {integrity: sha512-KzXQbOn3KvfwVQqQVEESQ0E0HnI2VbaTEZ+HF5NqsJIKl+5meepgE9TE5bxVqOY3r4IfSHpNvZBhzk0vbuhibg==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@next/swc-linux-arm64-musl@16.3.0-canary.67':
+    resolution: {integrity: sha512-3efvTioSwUx0MDA4R3D054Zim6FKCH/z3ZYezH9iiZ8AW4xk76oCDZjrwT1mCUWOJwFQIi7xQdPXUDlLmdin3g==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@next/swc-linux-x64-gnu@16.3.0-canary.67':
+    resolution: {integrity: sha512-pzTzsFpfvZJbH0Vh5xN1vl1Ia8jHBjwqlCggtGgffiKsSy+mzM0RfzVdmMWf0h4glt6XdqrptXW572q4IQLFVg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
+
+  '@next/swc-linux-x64-musl@16.3.0-canary.67':
+    resolution: {integrity: sha512-FmqNu6jrekWojadAZ/BvhfBDIxoDq46PY66krcFww5XF9a863kHlFlvDIlegT9hrZ4w0WRt18OC6//FgF0b7Bw==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@next/swc-win32-arm64-msvc@16.3.0-canary.67':
+    resolution: {integrity: sha512-5u6nlyDo2HcKk60wRRhv43SGeqjoE7enFlS964mbY1JUyD8i1WbRDwHu81dg4J2aD4JXfQBzMX31HZvp+lUohA==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@next/swc-win32-x64-msvc@16.3.0-canary.67':
+    resolution: {integrity: sha512-hkFGFCd3XGd+GE/3cRCFleZxlyQLz8A7IxOcGeI9TfORv8waRgP6k0alhfgNw9wa+0hrRTX1qcGJGypXZAsV5g==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [win32]
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -1512,9 +1561,8 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  next@https://vercel-packages.vercel.app/next/prs/91005/next:
-    resolution: {integrity: sha512-poiq0hnnYowuIXuOcgnKQf8vddgTMophzLn+P7E+fV4NNItQFrOWiB8IVAUAyIY1A9uiTyYmWzyS/+x3nWXSnA==, tarball: https://vercel-packages.vercel.app/next/prs/91005/next}
-    version: 16.2.0-preview-e6e7512f-20260307
+  next@16.3.0-canary.67:
+    resolution: {integrity: sha512-FZeurQnq+2mgHJBgheTiiOCpz3ZD+0JuWB1xrzV/U/8dyg7h5k7UIcfVLxX0Wwilz5nRRFvBpFFjcyWRn48YLQ==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
@@ -1629,8 +1677,8 @@ packages:
     resolution: {integrity: sha512-/+5VFTchJDoVj3bhoqi6UeymcD00DAwb1nJwamzPvHEszJ4FpF6SNNbUbOS8yI56qHzdV8eK0qEfOSiodkTdxg==}
     engines: {node: '>= 0.4'}
 
-  postcss@8.4.31:
-    resolution: {integrity: sha512-PS08Iboia9mts/2ygV3eLpY5ghnUcfLV/EXTOW1E2qYxJKGGBUtNjN76FYHnMs36RmARn41bC0AZmn+rR0OVpQ==}
+  postcss@8.5.10:
+    resolution: {integrity: sha512-pMMHxBOZKFU6HgAZ4eyGnwXF/EvPGGqUr0MnZ5+99485wwW41kW91A4LOGxSHhgugZmSChL5AlElNdwlNgcnLQ==}
     engines: {node: ^10 || ^12 || >=14}
 
   postcss@8.5.8:
@@ -2241,15 +2289,38 @@ snapshots:
       '@tybys/wasm-util': 0.10.1
     optional: true
 
-  '@next/env@https://vercel-packages.vercel.app/next/commits/e6e7512fab4b9f9c7b5e46009cf4859cd9317397/@next/env': {}
+  '@next/env@16.3.0-canary.67': {}
 
   '@next/eslint-plugin-next@16.1.6':
     dependencies:
       fast-glob: 3.3.1
 
-  '@next/playwright@16.2.0-canary.71': {}
+  '@next/playwright@16.3.0-canary.63(@playwright/test@1.58.2)':
+    optionalDependencies:
+      '@playwright/test': 1.58.2
 
-  '@next/swc-linux-x64-gnu@https://vercel-packages.vercel.app/next/commits/e6e7512fab4b9f9c7b5e46009cf4859cd9317397/@next/swc-linux-x64-gnu':
+  '@next/swc-darwin-arm64@16.3.0-canary.67':
+    optional: true
+
+  '@next/swc-darwin-x64@16.3.0-canary.67':
+    optional: true
+
+  '@next/swc-linux-arm64-gnu@16.3.0-canary.67':
+    optional: true
+
+  '@next/swc-linux-arm64-musl@16.3.0-canary.67':
+    optional: true
+
+  '@next/swc-linux-x64-gnu@16.3.0-canary.67':
+    optional: true
+
+  '@next/swc-linux-x64-musl@16.3.0-canary.67':
+    optional: true
+
+  '@next/swc-win32-arm64-msvc@16.3.0-canary.67':
+    optional: true
+
+  '@next/swc-win32-x64-msvc@16.3.0-canary.67':
     optional: true
 
   '@nodelib/fs.scandir@2.1.5':
@@ -3487,18 +3558,25 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next@https://vercel-packages.vercel.app/next/prs/91005/next(@babel/core@7.29.0)(@playwright/test@1.58.2)(react-dom@19.2.3(react@19.2.3))(react@19.2.3):
+  next@16.3.0-canary.67(@babel/core@7.29.0)(@playwright/test@1.58.2)(react-dom@19.2.3(react@19.2.3))(react@19.2.3):
     dependencies:
-      '@next/env': https://vercel-packages.vercel.app/next/commits/e6e7512fab4b9f9c7b5e46009cf4859cd9317397/@next/env
+      '@next/env': 16.3.0-canary.67
       '@swc/helpers': 0.5.15
       baseline-browser-mapping: 2.10.0
       caniuse-lite: 1.0.30001776
-      postcss: 8.4.31
+      postcss: 8.5.10
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
       styled-jsx: 5.1.6(@babel/core@7.29.0)(react@19.2.3)
     optionalDependencies:
-      '@next/swc-linux-x64-gnu': https://vercel-packages.vercel.app/next/commits/e6e7512fab4b9f9c7b5e46009cf4859cd9317397/@next/swc-linux-x64-gnu
+      '@next/swc-darwin-arm64': 16.3.0-canary.67
+      '@next/swc-darwin-x64': 16.3.0-canary.67
+      '@next/swc-linux-arm64-gnu': 16.3.0-canary.67
+      '@next/swc-linux-arm64-musl': 16.3.0-canary.67
+      '@next/swc-linux-x64-gnu': 16.3.0-canary.67
+      '@next/swc-linux-x64-musl': 16.3.0-canary.67
+      '@next/swc-win32-arm64-msvc': 16.3.0-canary.67
+      '@next/swc-win32-x64-msvc': 16.3.0-canary.67
       '@playwright/test': 1.58.2
       sharp: 0.34.5
     transitivePeerDependencies:
@@ -3605,7 +3683,7 @@ snapshots:
 
   possible-typed-array-names@1.1.0: {}
 
-  postcss@8.4.31:
+  postcss@8.5.10:
     dependencies:
       nanoid: 3.3.11
       picocolors: 1.1.1

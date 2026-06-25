@@ -2,8 +2,6 @@ import { Suspense } from "react";
 import { fetchProduct, fetchInventory } from "../../lib/data";
 import { connection } from "next/server";
 
-export const unstable_instant = { prefetch: "static" };
-
 export default async function StoreProductPage({
   params,
 }: {

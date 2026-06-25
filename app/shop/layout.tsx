@@ -1,10 +1,12 @@
-import Link from 'next/link'
+import Link from "next/link";
+import { setTimeout } from "timers/promises";
 
-export default function ShopLayout({
+export default async function ShopLayout({
   children,
 }: {
-  children: React.ReactNode
+  children: React.ReactNode;
 }) {
+  await setTimeout(100);
   return (
     <div className="max-w-2xl mx-auto p-8">
       <div className="mb-6 space-y-2">
@@ -28,5 +30,5 @@ export default function ShopLayout({
       </div>
       {children}
     </div>
-  )
+  );
 }

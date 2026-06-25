@@ -1,13 +1,15 @@
-import { fetchProduct, fetchInventory } from '../../lib/data'
+import { fetchProduct, fetchInventory } from "../../lib/data";
+
+// export const unstable_instant = { prefetch: "static" };
 
 export default async function ShopProductPage({
   params,
 }: {
-  params: Promise<{ id: string }>
+  params: Promise<{ id: string }>;
 }) {
-  const { id } = await params
-  const product = await fetchProduct(id)
-  const inventory = await fetchInventory(id)
+  const { id } = await params;
+  const product = await fetchProduct(id);
+  const inventory = await fetchInventory(id);
 
   return (
     <div className="rounded-lg border border-zinc-800 p-6 space-y-3">
@@ -18,5 +20,5 @@ export default async function ShopProductPage({
         Rendered at {new Date().toISOString()}
       </p>
     </div>
-  )
+  );
 }
